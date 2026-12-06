@@ -1,13 +1,11 @@
 ## Part 3
 
- <iframe src="notebook/Population.html" width="100%" height="600"></iframe>
+## Part 3
 
+[View Population Interactive Visualization](notebook/Population.html)
 
+## Part 4
 
- ## 4
- 
-   
-   <iframe src="notebook/CaseStudy.html" width="100%" height="600"></iframe>
+[View Case Study Interactive Visualization](notebook/CaseStudy.html)
 
-   
-   <iframe src="notebook/Monthly_Visits.html" width="100%" height="600"></iframe>
+[View Monthly Visits Interactive Visualization](notebook/Monthly_Visits.html)
