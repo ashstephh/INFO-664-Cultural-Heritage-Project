@@ -2,6 +2,13 @@
 
 ## Part 3
 
+<iframe
+  src="./notebooks/Population.html"
+  width="100%"
+  height="600"
+  style="border: none;">
+</iframe>
+
 [View Population Interactive Visualization](notebook/Population.html)
 
 ## Part 4
