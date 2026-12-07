@@ -5,90 +5,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Data Visualizations</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 30px;
-            background-color: #f5f6fa;
-            color: #222;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        header h1 {
-            margin-bottom: 10px;
-        }
-
-        header p {
-            color: #666;
-        }
-
-        .plot-container {
-            background: white;
-            padding: 20px;
-            margin-bottom: 30px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        }
-
-        .plot-container h2 {
-            margin-top: 0;
-        }
-
-        iframe {
-            width: 100%;
-            height: 650px;
-            border: none;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #777;
-        }
-    </style>
+    <title>UK Museums Project</title>
 </head>
 
 <body>
 
-    <header>
-        <h1>My Data Visualizations</h1>
-        <p>An interactive collection of Plotly visualizations</p>
-    </header>
+    <!-- Project Title -->
 
-    <main>
+    <h1>UK Museums Project</h1>
+    <p>Mapping Visitor Data across UK Museums</p>
 
-        <div class="plot-container">
-            <h2>Visualization 1</h2>
-            <iframe src="plots/UKBubble_Map.html"
-                    title="Visualization 1"></iframe>
-        </div>
+    <!-- Navigation Bar -->
 
-        <div class="plot-container">
-            <h2>Visualization 2</h2>
-            <iframe src="plots/London_Map.html"
-                    title="Visualization 2"></iframe>
-        </div>
+    <nav>
+        <a href="index.html">Introduction</a> |
+        <a href="part1.html">Part 1</a> |
+        <a href="part2.html">Part 2</a> |
+        <a href="conclusion.html">Conclusion</a>
+    </nav>
 
-        <div class="plot-container">
-            <h2>Visualization 3</h2>
-            <iframe src="plots/Grouped_BarChart_p.html"
-                    title="Visualization 3"></iframe>
-        </div>
+    <hr>
+
+    <!-- Introduction -->
+
+    <h2>Introduction</h2>
+
+    <p>
+        Through this project, I will analyze museum visitor data across the United Kingdom to better understand the relationship between museums, geographic distribution, and cultural engagement. Museums play a vital role in society, preserving history, art, and cultural heritage for millions of visitors each year. They serve as educational institutions, cultural landmarks, and important attractions for both international tourists and local communities. People from around the world travel to visit some of the most renowned museums, making them an important component of international tourism and local economies.
+    </p>
+
+    <!-- About the Project -->
+
+    <h2></h2>
+
+    <p>
+        Visitors are an important indicator of a museum's reach, accessibility, and public engagement. Through this project, I aim to map how museum visitor numbers and museum sizes have changed over time, how these patterns differ across the four countries of the United Kingdom and its English regions, and what these differences reveal about the country's broader cultural landscape. By examining museum distribution alongside visitor statistics and museum closures, I hope to better understand how cultural institutions are sustained, where they are concentrated, and which communities may have greater or more limited access to museums.
+    </p>
+
+    <!-- Project Structure -->
+
+    <h2>Data Sources</h2>
+
+    <p>
+        1. Mapping Museums UK Database
+My primary data source is the Mapping Museums UK Database, a collaborative research project conducted through Birkbeck, University of London. The project examines changes within the UK museum sector, particularly between 1960 and 2020. The database contains information on more than 4,000 museums and provides insight into the development, expansion, and closure of museums throughout the country.The Mapping Museums project focuses on understanding the changing museum landscape, specifically examining museum closures and the various factors that contribute to changes within the sector.
+The database categorizes museums according to several characteristics, including accreditation, subject matter, opening year, potential closure year, size, geographic location, and other institutional characteristics. One particularly useful feature for my research is its categorization of museums by visitor numbers.
+For example, the database defines a small museum as having 10,000 or fewer annual visitors. Other categories distinguish museums according to progressively larger visitor thresholds. This classification allows me to compare institutions not only by their geographic location but also by their relative visitor reach.
+Additionally, the database provides geographic coordinates, allowing me to map individual museums and examine their spatial distribution across the United Kingdom.
+    </p>
+    <p></p>
+2. A Geography of UK Museums
+My second data source is the article A Geography of UK Museums, which also utilizes the Mapping Museums UK Database. While the original database provides categorical information about individual museums, this article presents a more quantitative analysis of museum distribution.For this portion of my research, I am primarily utilizing tables that examine museum distribution and population distribution, with a particular focus on data from December 2017.The tables divide museum and population statistics by country and English region. Because England accounts for the largest proportion of museums in the United Kingdom, the article further breaks down its data by individual regions. This allows for a more detailed comparison of museum distribution within England rather than treating the country as one geographic unit.Using these percentages, I can examine how museum distribution compares across different regions and whether areas with larger populations necessarily have a greater concentration of museums.
+
+    </p>
+    <p>
+3. Monthly Visitor Statistics: Department for Culture, Media and Sport (DCMS)
+My final data source is the Monthly Visitor Statistics for Museums and Galleries, published through the UK Government website. This dataset provides monthly visitor counts for selected museums and galleries overseen by the Department for Culture, Media and Sport (DCMS).
+The dataset covers the period from 2019 to 2026, allowing me to examine changes in museum attendance over time. Unlike the Mapping Museums database, which provides broader information about thousands of museums, this dataset offers actual monthly visitor counts for a selection of individual institutions.
+It includes some of the United Kingdom's largest and most internationally recognized museums, such as the British Museum, alongside smaller institutions and museum sites such as Sir John So
 
 
-    </main>
+    </p>
 
-    <footer>
-        <p>Interactive Data Visualization Project</p>
-    </footer>
 
 </body>
 </html>
+
+
