@@ -28,19 +28,27 @@
     <main>
 
         <div class="plot-container">
-            <h2>Visualization 1</h2>
+            <h2>Bubble Map</h2>
+            <p> I created a bubble map showcasing the distribution of museums across the UK. The Mapping Museums UK Database provides the geographic coordinates for each museum. During my data cleaning, I had to filter out Crown dependencies from the database, such as the Isle of Man and the Channel Islands. 
+            At first, I created a choropleth and used district codes to help map the number of museums per district code. However, major cities such as London contained so many that it skewed how the distribution should accurately look. </p>
             <iframe src="plots/UKBubble_Map.html" width="100%" height="600"
                     title="Visualization 1"></iframe>
         </div>
 
         <div class="plot-container">
             <h2>Visualization 2</h2>
+            <p> Based on the clustering from the previous map, this bubble map focuses on the London area. Due to how many museums are within London, I wanted to get a closer look at how it's conentrated</p>
             <iframe src="plots/London_Map.html" width="100%" height="600"></iframe>
                     title="Visualization 2"></iframe>
         </div>
 
         <div class="plot-container">
             <h2>Visualization 3</h2>
+             <p> I wanted to examine how museum sizes are distributed throughout the UK and how this relates to museum closures.
+A major aspect of the Mapping Museums UK Database is its examination of museums that have closed over time. The database uses visitor numbers to classify museum size, allowing me to compare the distribution of small, medium, and larger museums across the different countries of the UK.
+    For this visualization, I created a faceted grouped bar chart that separates the data into three categories: total museums, closed museums, and museums that remain open or have no recorded closure date. I also color-coded the bars by country to make comparisons easier. In the first chart, representing total museums, England accounts for the largest number of museums across the visitor-size categories. Scotland follows, with Wales and Northern Ireland representing smaller numbers of museums. When examining museum closures, we can see that England's small museums account for the highest number of recorded closures. This is particularly noticeable when compared with the other countries and visitor-size categories.
+The final chart examines museums that remain open or have no recorded end date. Comparing these figures with the closure data provides another perspective on the distribution of museums across the UK. One limitation of this visualization is the presence of museums with unknown visitor-size classifications. Because these institutions cannot be assigned to a specific category, they may influence the overall distribution and make some comparisons less precise.
+</p>
             <iframe src="plots/Grouped_BarChart_p.html" width="100%" height="600"
                     title="Visualization 3"></iframe>
         </div>

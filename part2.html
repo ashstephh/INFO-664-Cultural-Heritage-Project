@@ -30,19 +30,36 @@
 
         <div class="plot-container">
             <h2>Visualization 1</h2>
+            <p>Utilizing the data from A Geography of UK Museums, I created a heat map to examine the distribution of museum sizes across the different English regions.
+Unlike the categorical data in the Mapping Museums UK Database, this source provides percentage-based figures, allowing me to compare the relative distribution of museum sizes across regions.
+Because England accounts for the largest share of museums in the UK, there is a wider variety of museum distribution across its individual regions. This regional breakdown allows me to examine differences that might otherwise be overlooked when looking at the UK as a whole.
+As shown in the heat map, the South West has a particularly noticeable concentration of museums within the visitor-size categories. This region accounts for approximately [INSERT PERCENTAGE]. These percentages help me understand how museum sizes are distributed across England, rather than focusing solely on the total number of institutions. </p>
+
             <iframe src="plots/Heatmap.html" width="100%" height="600"
                     title="Visualization 1"></iframe>
         </div>
         
 
         <div class="plot-container">
-            <h2>Visualization 3</h2>
-            <iframe src="plots/Heatmap.html" width="100%" height="600"
+            <h2>Visualization 2</h2>
+            <p> Using the monthly statistics published on the UK Government website, I examined attendance figures for museums and galleries under the DCMS. This dataset includes several major institutions, such as the British Museum, alongside smaller museums and galleries, including Sir John Soane's Museum.
+I wanted to compare actual attendance patterns between museums of different sizes and examine how visitor numbers have changed over time.
+To maintain consistency with my previous visualizations, I used the same general visitor-size categories established in the Mapping Museums UK Database to classify the museums. I also normalized the visitor figures into percentages to make comparisons between institutions easier.
+This normalization was particularly important because the difference in attendance between large and small museums is substantial. When using raw visitor counts, larger institutions dominate the visualization, making it difficult to identify patterns among smaller museums. Converting the data to percentages lets me better compare relative changes in attendance across museums operating at very different scales.
+Another important aspect of this dataset is its coverage beginning in 2019. This allows me to examine changes in attendance before, during, and after the COVID-19 pandemic, providing an opportunity to understand how different museums experienced changes in visitor numbers over time.
+</p>
+            <iframe src="plots/MonthlyVisits.html" width="100%" height="600"
                     title="Visualization 3"></iframe>
         </div>
 
         <div class="plot-container">
             <h2>Visualization 3</h2>
+            <p> One particularly interesting comparison is between the British Museum and smaller institutions such as Sir John Soane's Museum.
+These museums represent two very different scales of museum operation. The British Museum attracts visitors from around the world, while smaller museums often serve more localized audiences.
+Comparing their attendance patterns allows me to examine whether changes in visitor numbers are experienced similarly across institutions of different sizes.
+This also connects to the broader discussion surrounding the sustainability of smaller museums. An article titled Three to Give: Small Museums Still Fear Being Closed Down Due to Low Visitor Numbers highlights concerns about the challenges smaller museums face in maintaining attendance and remaining operational.
+By examining actual monthly attendance alongside the historical data from the Mapping Museums UK Database, I can connect contemporary visitor patterns with the longer-term changes occurring throughout the museum sector.’
+</p>
             <iframe src="plots/CaseStudy.html" width="100%" height="600"
                     title="Visualization 3"></iframe>
         </div>
