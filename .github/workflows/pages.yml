@@ -52,7 +52,11 @@ jobs:
       - name: Add JupyterLite to the site
         # sudo because the Jekyll step creates _site as a different user
         run: sudo cp -r _jupyterlite _site/notebook
-
+      
+      - name: Publish standalone Plotly visualizations
+        run: |
+          mkdir -p _site/plots
+          cp notebook/*.html _site/plots/
       - uses: actions/upload-pages-artifact@v5
 
   deploy:
