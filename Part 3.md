@@ -3,10 +3,10 @@
 ## Part 3
 
 <iframe
-  src="./notebooks/Population.html"
+  src="./notebook/CaseStudy.html"
   width="100%"
-  height="600"
-  style="border: none;">
+  height="700"
+  style="border:none;">
 </iframe>
 
 [View Population Interactive Visualization](notebook/Population.html)
