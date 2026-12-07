@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,8 +22,12 @@
             margin-bottom: 40px;
         }
 
-        h1 {
+        header h1 {
             margin-bottom: 10px;
+        }
+
+        header p {
+            color: #666;
         }
 
         .plot-container {
@@ -30,13 +35,23 @@
             padding: 20px;
             margin-bottom: 30px;
             border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .plot-container h2 {
+            margin-top: 0;
         }
 
         iframe {
             width: 100%;
-            height: 600px;
+            height: 650px;
             border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
         }
     </style>
 </head>
@@ -45,24 +60,64 @@
 
     <header>
         <h1>My Data Visualizations</h1>
-        <p>A collection of interactive Plotly visualizations</p>
+        <p>An interactive collection of Plotly visualizations</p>
     </header>
 
-    <div class="plot-container">
-        <h2>Visualization 1</h2>
-        <iframe src="notebook/UKBubble_Map.html"></iframe>
-    </div>
+    <main>
 
-    <div class="plot-container">
-        <h2>Visualization 2</h2>
-        <iframe src="notebook/London_Map.html"></iframe>
-    </div>
+        <div class="plot-container">
+            <h2>Visualization 1</h2>
+            <iframe src="plots/UKBubble_Map.html"
+                    title="Visualization 1"></iframe>
+        </div>
 
-    <div class="plot-container">
-        <h2>Visualization 3</h2>
-        <iframe src="notebook/Grouped_BarChart_p.html.html"></iframe>
-    </div>
+        <div class="plot-container">
+            <h2>Visualization 2</h2>
+            <iframe src="plots/plot2.html"
+                    title="Visualization 2"></iframe>
+        </div>
 
+        <div class="plot-container">
+            <h2>Visualization 3</h2>
+            <iframe src="plots/plot3.html"
+                    title="Visualization 3"></iframe>
+        </div>
+
+        <div class="plot-container">
+            <h2>Visualization 4</h2>
+            <iframe src="plots/plot4.html"
+                    title="Visualization 4"></iframe>
+        </div>
+
+        <div class="plot-container">
+            <h2>Visualization 5</h2>
+            <iframe src="plots/plot5.html"
+                    title="Visualization 5"></iframe>
+        </div>
+
+        <div class="plot-container">
+            <h2>Visualization 6</h2>
+            <iframe src="plots/plot6.html"
+                    title="Visualization 6"></iframe>
+        </div>
+
+        <div class="plot-container">
+            <h2>Visualization 7</h2>
+            <iframe src="plots/plot7.html"
+                    title="Visualization 7"></iframe>
+        </div>
+
+        <div class="plot-container">
+            <h2>Visualization 8</h2>
+            <iframe src="plots/plot8.html"
+                    title="Visualization 8"></iframe>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Interactive Data Visualization Project</p>
+    </footer>
 
 </body>
 </html>
